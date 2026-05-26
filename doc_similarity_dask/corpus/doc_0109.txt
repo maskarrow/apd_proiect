@@ -1,0 +1,1 @@
+Consistency models define how updates are propagated across nodes. The CAP theorem states that a distributed system can provide at most two of three guarantees. Dask provides parallel computing capabilities for Python workflows.

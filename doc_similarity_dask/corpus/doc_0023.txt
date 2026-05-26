@@ -1,0 +1,1 @@
+SQL is the standard language for querying relational databases. Relational databases store data in tables with predefined schemas. Normalization eliminates redundancy in relational database design. Sharding partitions data across multiple database nodes. Graph databases represent data as nodes and edges.

@@ -1,0 +1,1 @@
+Distributed systems coordinate multiple computers to solve a problem. Consensus algorithms allow distributed nodes to agree on a single value. Consensus algorithms allow distributed nodes to agree on a single value. MapReduce is a programming model for processing large datasets in parallel.

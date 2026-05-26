@@ -1,0 +1,1 @@
+Sharding partitions data across multiple database nodes. Normalization eliminates redundancy in relational database design. ACID properties ensure reliable database transactions. Replication copies data to multiple nodes for availability. SQL is the standard language for querying relational databases.

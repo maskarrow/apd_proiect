@@ -1,0 +1,1 @@
+Regularization techniques such as dropout reduce overfitting. Gradient descent optimizes the parameters of a model iteratively. Neural networks are computational models inspired by the human brain. Recurrent networks process sequential data such as text or time series. Convolutional neural networks are effective for image classification tasks.

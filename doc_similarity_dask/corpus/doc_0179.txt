@@ -1,0 +1,1 @@
+Sharding partitions data across multiple database nodes. Normalization eliminates redundancy in relational database design.

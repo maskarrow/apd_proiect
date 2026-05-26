@@ -1,0 +1,1 @@
+Overfitting occurs when a model memorizes training data rather than generalizing. Deep learning uses multiple layers to learn hierarchical representations. Gradient descent optimizes the parameters of a model iteratively. Attention mechanisms allow models to focus on relevant parts of the input.

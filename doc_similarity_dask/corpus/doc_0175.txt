@@ -1,0 +1,1 @@
+Indexing speeds up query performance at the cost of additional storage. Replication copies data to multiple nodes for availability. Relational databases store data in tables with predefined schemas. Sharding partitions data across multiple database nodes. Column-oriented storage is efficient for analytical query workloads.

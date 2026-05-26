@@ -1,0 +1,1 @@
+Convolutional neural networks are effective for image classification tasks. Batch normalization stabilizes training by normalizing layer inputs.

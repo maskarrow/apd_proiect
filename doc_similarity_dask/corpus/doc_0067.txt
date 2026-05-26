@@ -1,0 +1,1 @@
+Replication copies data to multiple nodes for availability. Graph databases represent data as nodes and edges. Replication copies data to multiple nodes for availability.

@@ -1,0 +1,1 @@
+Named entity recognition identifies proper nouns in text. Sentiment analysis classifies the emotional tone of a document. Word embeddings represent words as dense numerical vectors. TF-IDF measures the importance of a word relative to a document corpus.

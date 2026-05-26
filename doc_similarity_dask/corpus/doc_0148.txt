@@ -1,0 +1,1 @@
+Deep learning uses multiple layers to learn hierarchical representations. Transfer learning reuses pretrained models for new tasks. Transfer learning reuses pretrained models for new tasks. Recurrent networks process sequential data such as text or time series. Overfitting occurs when a model memorizes training data rather than generalizing.

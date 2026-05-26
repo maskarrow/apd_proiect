@@ -1,0 +1,1 @@
+Message passing is used for communication between distributed processes. MapReduce is a programming model for processing large datasets in parallel. Consistency models define how updates are propagated across nodes. Message passing is used for communication between distributed processes.

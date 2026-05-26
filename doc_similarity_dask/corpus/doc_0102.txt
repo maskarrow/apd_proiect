@@ -1,0 +1,1 @@
+Topic modeling discovers latent themes in a collection of documents. TF-IDF measures the importance of a word relative to a document corpus. Sentiment analysis classifies the emotional tone of a document.

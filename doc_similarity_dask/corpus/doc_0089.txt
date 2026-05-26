@@ -1,0 +1,1 @@
+Consensus algorithms allow distributed nodes to agree on a single value. Dask provides parallel computing capabilities for Python workflows. Fault tolerance ensures the system continues operating despite failures. MapReduce is a programming model for processing large datasets in parallel.

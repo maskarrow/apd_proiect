@@ -1,0 +1,1 @@
+BERT uses bidirectional transformers to model language context. Sentiment analysis classifies the emotional tone of a document. TF-IDF measures the importance of a word relative to a document corpus. Cosine similarity computes the angle between two document vectors.

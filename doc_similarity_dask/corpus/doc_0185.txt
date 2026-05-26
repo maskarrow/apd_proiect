@@ -1,0 +1,1 @@
+Dask provides parallel computing capabilities for Python workflows. Consensus algorithms allow distributed nodes to agree on a single value. Distributed systems coordinate multiple computers to solve a problem.

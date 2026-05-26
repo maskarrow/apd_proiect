@@ -1,0 +1,1 @@
+Cosine similarity computes the angle between two document vectors. TF-IDF measures the importance of a word relative to a document corpus.

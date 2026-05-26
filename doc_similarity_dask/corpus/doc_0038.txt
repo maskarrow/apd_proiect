@@ -1,0 +1,1 @@
+BERT uses bidirectional transformers to model language context. Sentiment analysis classifies the emotional tone of a document. Named entity recognition identifies proper nouns in text.

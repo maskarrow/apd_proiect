@@ -1,0 +1,1 @@
+Stop words are common words that carry little semantic meaning. Topic modeling discovers latent themes in a collection of documents. Natural language processing enables computers to understand human language.

@@ -1,0 +1,1 @@
+Relational databases store data in tables with predefined schemas. ACID properties ensure reliable database transactions.

@@ -1,0 +1,1 @@
+Fault tolerance ensures the system continues operating despite failures. Load balancing distributes workloads evenly across computing resources.

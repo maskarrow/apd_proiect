@@ -1,0 +1,1 @@
+Column-oriented storage is efficient for analytical query workloads. SQL is the standard language for querying relational databases. Normalization eliminates redundancy in relational database design. Indexing speeds up query performance at the cost of additional storage. SQL is the standard language for querying relational databases.

@@ -1,0 +1,1 @@
+Graph databases represent data as nodes and edges. Normalization eliminates redundancy in relational database design. Column-oriented storage is efficient for analytical query workloads.

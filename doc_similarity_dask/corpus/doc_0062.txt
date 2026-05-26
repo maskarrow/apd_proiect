@@ -1,0 +1,1 @@
+TF-IDF measures the importance of a word relative to a document corpus. Tokenization splits text into individual words or subword units. Natural language processing enables computers to understand human language.

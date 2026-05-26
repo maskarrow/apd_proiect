@@ -1,0 +1,1 @@
+Neural networks are computational models inspired by the human brain. Convolutional neural networks are effective for image classification tasks. Regularization techniques such as dropout reduce overfitting. Transfer learning reuses pretrained models for new tasks.

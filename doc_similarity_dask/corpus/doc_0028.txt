@@ -1,0 +1,1 @@
+Transfer learning reuses pretrained models for new tasks. Convolutional neural networks are effective for image classification tasks. Regularization techniques such as dropout reduce overfitting. Deep learning uses multiple layers to learn hierarchical representations.

@@ -1,0 +1,1 @@
+Apache Spark extends MapReduce with in-memory computation. MapReduce is a programming model for processing large datasets in parallel. Apache Spark extends MapReduce with in-memory computation. The CAP theorem states that a distributed system can provide at most two of three guarantees. Consensus algorithms allow distributed nodes to agree on a single value.

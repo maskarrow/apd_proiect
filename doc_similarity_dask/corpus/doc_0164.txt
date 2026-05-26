@@ -1,0 +1,1 @@
+Transfer learning reuses pretrained models for new tasks. Recurrent networks process sequential data such as text or time series.

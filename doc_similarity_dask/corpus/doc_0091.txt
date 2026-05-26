@@ -1,0 +1,1 @@
+ACID properties ensure reliable database transactions. Sharding partitions data across multiple database nodes.

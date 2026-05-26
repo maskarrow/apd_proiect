@@ -1,0 +1,1 @@
+Message passing is used for communication between distributed processes. Distributed systems coordinate multiple computers to solve a problem. MapReduce is a programming model for processing large datasets in parallel. Consensus algorithms allow distributed nodes to agree on a single value. MapReduce is a programming model for processing large datasets in parallel.

@@ -1,0 +1,1 @@
+Neural networks are computational models inspired by the human brain. Recurrent networks process sequential data such as text or time series.

@@ -1,0 +1,1 @@
+Message passing is used for communication between distributed processes. The CAP theorem states that a distributed system can provide at most two of three guarantees. Fault tolerance ensures the system continues operating despite failures.

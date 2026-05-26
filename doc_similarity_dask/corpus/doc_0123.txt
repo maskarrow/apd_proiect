@@ -1,0 +1,1 @@
+Replication copies data to multiple nodes for availability. ACID properties ensure reliable database transactions. Column-oriented storage is efficient for analytical query workloads. Normalization eliminates redundancy in relational database design. ACID properties ensure reliable database transactions. Indexing speeds up query performance at the cost of additional storage.

@@ -1,0 +1,1 @@
+Normalization eliminates redundancy in relational database design. Relational databases store data in tables with predefined schemas. ACID properties ensure reliable database transactions.

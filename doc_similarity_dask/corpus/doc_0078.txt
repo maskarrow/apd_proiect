@@ -1,0 +1,1 @@
+Topic modeling discovers latent themes in a collection of documents. Word embeddings represent words as dense numerical vectors. Topic modeling discovers latent themes in a collection of documents.

@@ -1,0 +1,1 @@
+MapReduce is a programming model for processing large datasets in parallel. Consensus algorithms allow distributed nodes to agree on a single value. Consistency models define how updates are propagated across nodes. Message passing is used for communication between distributed processes. Apache Spark extends MapReduce with in-memory computation.
